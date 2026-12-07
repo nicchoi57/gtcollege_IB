@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-label="Campus Facilities Overview">
+  <rect width="600" height="340" rx="14" fill="#faf8f4" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="30" y="30" width="250" height="130" rx="10" fill="#0f294a"/>
+  <text x="155" y="88" text-anchor="middle" fill="#f3d08a" font-family="Georgia, serif" font-size="17" font-weight="700">Research &amp; Innovation Wing</text>
+  <text x="155" y="114" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="12">Biotech Lab • Maker Studio • Robotics</text>
+
+  <rect x="320" y="30" width="250" height="130" rx="10" fill="#1e6b63"/>
+  <text x="445" y="88" text-anchor="middle" fill="#ffffff" font-family="Georgia, serif" font-size="17" font-weight="700">Learning Commons</text>
+  <text x="445" y="114" text-anchor="middle" fill="#e6f3f1" font-family="Arial, sans-serif" font-size="12">35,000+ Volumes • IB Study Pods</text>
+
+  <rect x="30" y="180" width="250" height="130" rx="10" fill="#c8963e"/>
+  <text x="155" y="238" text-anchor="middle" fill="#ffffff" font-family="Georgia, serif" font-size="17" font-weight="700">Performing Arts Hall</text>
+  <text x="155" y="264" text-anchor="middle" fill="#faf1df" font-family="Arial, sans-serif" font-size="12">600-Seat Auditorium • Black Box Theatre</text>
+
+  <rect x="320" y="180" width="250" height="130" rx="10" fill="#1d4b82"/>
+  <text x="445" y="238" text-anchor="middle" fill="#ffffff" font-family="Georgia, serif" font-size="17" font-weight="700">Athletics Complex</text>
+  <text x="445" y="264" text-anchor="middle" fill="#e2e8f0" font-family="Arial, sans-serif" font-size="12">Indoor Pool • Multi-Sport Arena</text>
+</svg>

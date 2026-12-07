@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="G.T. College Crest">
+  <defs>
+    <linearGradient id="shieldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f294a"/>
+      <stop offset="100%" stop-color="#1d4b82"/>
+    </linearGradient>
+  </defs>
+  <path d="M16 14h88v46c0 28-20 44-44 52-24-8-44-24-44-52V14z" fill="url(#shieldGrad)" stroke="#c8963e" stroke-width="5"/>
+  <path d="M26 24h68v35c0 21-15 34-34 40-19-6-34-19-34-40V24z" fill="none" stroke="#f3d08a" stroke-width="1.5" opacity="0.65"/>
+  <circle cx="60" cy="46" r="16" fill="none" stroke="#c8963e" stroke-width="2.5"/>
+  <path d="M47 46h26M60 33v26" stroke="#f3d08a" stroke-width="2" opacity="0.8"/>
+  <text x="60" y="79" text-anchor="middle" fill="#ffffff" font-family="Georgia, serif" font-size="16" font-weight="700" letter-spacing="1.5">G.T.</text>
+  <text x="60" y="93" text-anchor="middle" fill="#f3d08a" font-family="Arial, sans-serif" font-size="7.5" font-weight="700" letter-spacing="1.2">EST. 1996</text>
+</svg>

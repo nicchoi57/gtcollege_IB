@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Multiple Intelligences and Student Enrichment">
+  <rect width="600" height="360" rx="14" fill="#0f294a"/>
+  <text x="300" y="46" text-anchor="middle" fill="#f3d08a" font-family="Georgia, serif" font-size="22" font-weight="700">Nurturing Multiple Intelligences</text>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <rect x="36" y="78" width="162" height="114" rx="10" fill="#163a66" stroke="#c8963e" stroke-width="1.5"/>
+    <text x="117" y="122" fill="#f3d08a" font-size="14" font-weight="700">STEM &amp; iGEM Lab</text>
+    <text x="117" y="146" fill="#e2e8f0" font-size="11">Synthetic Biology,</text>
+    <text x="117" y="162" fill="#e2e8f0" font-size="11">Robotics &amp; AI Research</text>
+
+    <rect x="219" y="78" width="162" height="114" rx="10" fill="#163a66" stroke="#1e6b63" stroke-width="1.5"/>
+    <text x="300" y="122" fill="#7ce0d3" font-size="14" font-weight="700">Performing Arts</text>
+    <text x="300" y="146" fill="#e2e8f0" font-size="11">Symphony Orchestra,</text>
+    <text x="300" y="162" fill="#e2e8f0" font-size="11">Drama &amp; Visual Arts</text>
+
+    <rect x="402" y="78" width="162" height="114" rx="10" fill="#163a66" stroke="#c8963e" stroke-width="1.5"/>
+    <text x="483" y="122" fill="#f3d08a" font-size="14" font-weight="700">Global Leadership</text>
+    <text x="483" y="146" fill="#e2e8f0" font-size="11">MUN, Debate &amp;</text>
+    <text x="483" y="162" fill="#e2e8f0" font-size="11">CAS Service Trips</text>
+
+    <rect x="36" y="212" width="254" height="110" rx="10" fill="#1e6b63"/>
+    <text x="163" y="256" fill="#ffffff" font-size="15" font-weight="700">Elective Day &amp; Talent Classes</text>
+    <text x="163" y="280" fill="#e6f3f1" font-size="11.5">Dedicated weekly blocks for passion projects</text>
+
+    <rect x="310" y="212" width="254" height="110" rx="10" fill="#c8963e"/>
+    <text x="437" y="256" fill="#ffffff" font-size="15" font-weight="700">Sports Friday &amp; Athletics</text>
+    <text x="437" y="280" fill="#faf1df" font-size="11.5">20+ varsity teams, fencing, swimming &amp; fitness</text>
+  </g>
+</svg>

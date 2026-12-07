@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="IB Diploma Programme Structure Diagram">
+  <rect width="600" height="400" rx="14" fill="#faf8f4" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="300" y="42" text-anchor="middle" fill="#0f294a" font-family="Georgia, serif" font-size="20" font-weight="700">IB Diploma Programme Architecture</text>
+  <!-- Outer Hexagon -->
+  <polygon points="300,72 455,148 455,272 300,348 145,272 145,148" fill="#ffffff" stroke="#0f294a" stroke-width="3"/>
+  <!-- Core Circle -->
+  <circle cx="300" cy="210" r="68" fill="#0f294a"/>
+  <text x="300" y="196" text-anchor="middle" fill="#f3d08a" font-family="Arial, sans-serif" font-size="12" font-weight="700">DP CORE</text>
+  <text x="300" y="215" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="11">TOK • EE • CAS</text>
+  <text x="300" y="233" text-anchor="middle" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="10">Learner Profile</text>
+  <!-- Six Subject Group Nodes -->
+  <g font-family="Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">
+    <rect x="220" y="64" width="160" height="32" rx="16" fill="#1d4b82"/>
+    <text x="300" y="84" fill="#ffffff">1. Studies in Language &amp; Lit</text>
+
+    <rect x="405" y="128" width="165" height="32" rx="16" fill="#1e6b63"/>
+    <text x="487" y="148" fill="#ffffff">2. Language Acquisition</text>
+
+    <rect x="405" y="258" width="165" height="32" rx="16" fill="#c8963e"/>
+    <text x="487" y="278" fill="#ffffff">3. Individuals &amp; Societies</text>
+
+    <rect x="220" y="324" width="160" height="32" rx="16" fill="#1d4b82"/>
+    <text x="300" y="344" fill="#ffffff">4. Sciences</text>
+
+    <rect x="30" y="258" width="165" height="32" rx="16" fill="#1e6b63"/>
+    <text x="112" y="278" fill="#ffffff">5. Mathematics</text>
+
+    <rect x="30" y="128" width="165" height="32" rx="16" fill="#c8963e"/>
+    <text x="112" y="148" fill="#ffffff">6. The Arts / Electives</text>
+  </g>
+</svg>
