@@ -1,21 +1,18 @@
 /**
  * G.T. College (優才書院) — Main Client Script
  * Handles:
- *  1. Mobile navigation & dropdown menus
- *  2. GA4 / GTM dataLayer tracking (whatsapp_click)
- *  3. FAQ accordions, Subject/News filters, and Form submissions
+ *  1. GTM / GA4 dataLayer tracking (whatsapp_click)
+ *  2. Hero Explore Slider (gtcollege.edu.hk style)
+ *  3. Mobile navigation & dropdown menus
+ *  4. FAQ accordions, Subject/News filters, Forms, and Scroll-to-Top
  */
 
 (function () {
   "use strict";
 
-  // Ensure dataLayer exists for Google Tag Manager
   window.dataLayer = window.dataLayer || [];
 
-  /* ------------------------------------------------------------------------
-     1. GTM / GA4 Event: whatsapp_click
-     Tracks every click on wa.me links or [data-track="whatsapp"] elements
-     ------------------------------------------------------------------------ */
+  /* 1. GTM / GA4 Event: whatsapp_click */
   function initWhatsAppTracking() {
     var waLinks = document.querySelectorAll('a[href*="wa.me"], [data-track="whatsapp"]');
     waLinks.forEach(function (link) {
@@ -34,9 +31,31 @@
     });
   }
 
-  /* ------------------------------------------------------------------------
-     2. Mobile Navigation & Dropdowns
-     ------------------------------------------------------------------------ */
+  /* 2. Hero Explore Slider */
+  function initHeroSlider() {
+    var slides = document.querySelectorAll(".hero-slide");
+    var dots = document.querySelectorAll(".slider-dot");
+    var prevBtn = document.querySelector("[data-slider-prev]");
+    var nextBtn = document.querySelector("[data-slider-next]");
+    if (!slides.length) return;
+
+    var current = 0;
+    function showSlide(idx) {
+      current = (idx + slides.length) % slides.length;
+      slides.forEach(function (s, i) { s.classList.toggle("active", i === current); });
+      dots.forEach(function (d, i) { d.classList.toggle("active", i === current); });
+    }
+
+    if (prevBtn) prevBtn.addEventListener("click", function () { showSlide(current - 1); });
+    if (nextBtn) nextBtn.addEventListener("click", function () { showSlide(current + 1); });
+    dots.forEach(function (dot, i) {
+      dot.addEventListener("click", function () { showSlide(i); });
+    });
+
+    setInterval(function () { showSlide(current + 1); }, 6500);
+  }
+
+  /* 3. Mobile Navigation & Dropdowns */
   function initNavigation() {
     var toggle = document.querySelector(".nav-toggle");
     var nav = document.querySelector(".main-nav");
@@ -52,19 +71,15 @@
       trigger.addEventListener("click", function (e) {
         if (window.innerWidth <= 860) {
           e.preventDefault();
-          var parent = trigger.parentElement;
-          parent.classList.toggle("open");
+          trigger.parentElement.classList.toggle("open");
         }
       });
     });
   }
 
-  /* ------------------------------------------------------------------------
-     3. FAQ Accordion (admissions-faq.html)
-     ------------------------------------------------------------------------ */
+  /* 4. FAQ Accordion */
   function initAccordions() {
-    var questions = document.querySelectorAll(".faq-question");
-    questions.forEach(function (btn) {
+    document.querySelectorAll(".faq-question").forEach(function (btn) {
       btn.addEventListener("click", function () {
         var item = btn.closest(".faq-item");
         var isOpen = item.classList.toggle("open");
@@ -75,67 +90,65 @@
     });
   }
 
-  /* ------------------------------------------------------------------------
-     4. Category Filter (subject-choices.html, news-events.html, school-calendar.html)
-     ------------------------------------------------------------------------ */
+  /* 5. Category Filters */
   function initFilters() {
-    var filterBars = document.querySelectorAll("[data-filter-group]");
-    filterBars.forEach(function (bar) {
-      var targetSelector = bar.getAttribute("data-filter-group");
+    document.querySelectorAll("[data-filter-group]").forEach(function (bar) {
+      var items = document.querySelectorAll(bar.getAttribute("data-filter-group"));
       var buttons = bar.querySelectorAll(".filter-btn");
-      var items = document.querySelectorAll(targetSelector);
-
       buttons.forEach(function (btn) {
         btn.addEventListener("click", function () {
           buttons.forEach(function (b) { b.classList.remove("active"); });
           btn.classList.add("active");
           var filter = btn.getAttribute("data-filter");
-
           items.forEach(function (item) {
             var cat = item.getAttribute("data-category") || "";
-            if (filter === "all" || cat.indexOf(filter) !== -1) {
-              item.style.display = "";
-            } else {
-              item.style.display = "none";
-            }
+            item.style.display = (filter === "all" || cat.indexOf(filter) !== -1) ? "" : "none";
           });
         });
       });
     });
   }
 
-  /* ------------------------------------------------------------------------
-     5. Static Form Handler (info-sessions.html & contact.html)
-     ------------------------------------------------------------------------ */
+  /* 6. Static Form Handler */
   function initForms() {
-    var forms = document.querySelectorAll("form[data-static-form]");
-    forms.forEach(function (form) {
+    document.querySelectorAll("form[data-static-form]").forEach(function (form) {
       form.addEventListener("submit", function (e) {
         e.preventDefault();
         var status = form.querySelector(".form-status");
-        var formName = form.getAttribute("data-static-form") || "enquiry_form";
-
         window.dataLayer.push({
           event: "form_submit_attempt",
-          form_name: formName,
+          form_name: form.getAttribute("data-static-form") || "enquiry_form",
           page_path: window.location.pathname
         });
-
         if (status) {
           status.className = "form-status success";
           status.textContent =
-            "Thank you. Your submission has been received by our Admissions & General Office. For urgent enquiries, please message us directly on WhatsApp (852-6542xxxx).";
+            "Thank you. Your submission has been received by our Admissions & General Office. For urgent enquiries, please message us on WhatsApp (852-6542xxxx).";
         }
         form.reset();
       });
     });
   }
 
+  /* 7. Scroll to Top */
+  function initScrollTop() {
+    var btn = document.querySelector(".scroll-top-btn");
+    if (!btn) return;
+    window.addEventListener("scroll", function () {
+      btn.classList.toggle("visible", window.scrollY > 320);
+    });
+    btn.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     initWhatsAppTracking();
+    initHeroSlider();
     initNavigation();
     initAccordions();
     initFilters();
     initForms();
+    initScrollTop();
   });
 })();
